@@ -1,0 +1,50 @@
+{
+  "component_manifest_path": "prototype/delivery/artifacts/component-manifest.json",
+  "components": [],
+  "exports": [],
+  "file_count": 3,
+  "files": [
+    {
+      "byte_count": 11,
+      "evidence_source": "build_shared_workspace",
+      "line_count": 1,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/components/index.ts",
+      "read_when": "Before changing public shared exports or diagnosing @/components import failures.",
+      "responsibility": "Exports every public shared component imported by page workers through @/components.",
+      "role": "shared_barrel",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "byte_count": 3520,
+      "evidence_source": "build_shared_workspace",
+      "line_count": 130,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/global.css",
+      "read_when": "Before changing shared/global theme variables, resets, or shared style primitives.",
+      "responsibility": "Materializes the locked theme reset, global CSS variables, and shared visual primitives.",
+      "role": "shared_global_css",
+      "sha256": "c8ee71ff9640d6efd7c3ccfe4e8e99d3a448562eb8bccb542b70a0e9379cef41"
+    },
+    {
+      "byte_count": 295,
+      "evidence_source": "build_shared_workspace",
+      "line_count": 6,
+      "ownership": "generate_shared_component_kit/build_shared",
+      "path": "prototype/src/fonts.css",
+      "read_when": "Before editing this shared-kit support source.",
+      "responsibility": "Implements shared component kit source used by the shared barrel.",
+      "role": "shared_support_source",
+      "sha256": "7a85b12f9ab153bf4f79bda08acbc5921e53d6e119e72d30445d18fad91ec6d5"
+    }
+  ],
+  "page_plan_contract": "compact_v1",
+  "read_errors": [],
+  "schema": "prototype.shared_source_manifest.v1",
+  "shared_kit_entry_path": "prototype/src/components/index.ts",
+  "source": "build_shared",
+  "source_manifest_path": "prototype/delivery/artifacts/component-sources.json",
+  "source_root": "prototype/src/components",
+  "verified_at": "2026-12-21T06:53:52Z",
+  "verified_by": "build_shared"
+}
